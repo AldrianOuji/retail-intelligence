@@ -1,0 +1,4 @@
+customer_cluster,cluster_label,customer_count,silhouette_score
+0,High-Value Customers,2497,0.3348647466246863
+1,Low-Value Customers,3356,0.40558420006092716
+-1,Overall Model,5853,0.37541394972258896

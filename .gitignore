@@ -1,0 +1,39 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Large datasets excluded from GitHub
+data/raw/
+data/processed/online_retail_cleaned.csv
+data/processed/market_basket_transactions.csv
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+desktop.ini
